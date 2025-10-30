@@ -67,4 +67,10 @@ Expected: `author` becomes `{ id, name: "unknown", bio: "Profile unavailable" }`
 - Circuit helpers live in `src/circuit/` (`circuitStore`, `withCircuit`).
 - This demo focuses on a manual OPEN/CLOSE. You can extend it with failure counters and half-open windows using Redis TTLs.
 
+----------------------------------------------------------------------------------------------------------------------------------
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7c3a5021-172f-4497-b9b7-911b9e7760f9" width="48%" />
+  <img src="https://github.com/user-attachments/assets/1cb46363-9e9c-4434-b242-ed4a470b99ce" width="48%" />
+</p>
 
